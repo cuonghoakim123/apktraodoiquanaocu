@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Trao Đổi Quần Áo</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_favorites">Yêu thích</string>
+    <string name="nav_chats">Tin nhắn</string>
+    <string name="nav_profile">Cá nhân</string>
+    
+    <!-- Auth -->
+    <string name="login">Đăng nhập</string>
+    <string name="register">Đăng ký</string>
+    <string name="email_or_phone">Email hoặc số điện thoại</string>
+    <string name="password">Mật khẩu</string>
+    <string name="confirm_password">Xác nhận mật khẩu</string>
+    <string name="full_name">Họ và tên</string>
+    <string name="email">Email</string>
+    <string name="phone">Số điện thoại</string>
+    
+    <!-- Product -->
+    <string name="add_product">Thêm sản phẩm</string>
+    <string name="title">Tiêu đề</string>
+    <string name="description">Mô tả</string>
+    <string name="price">Giá</string>
+    <string name="exchange_mode">Chế độ trao đổi</string>
+    <string name="condition">Tình trạng</string>
+    <string name="size">Kích thước</string>
+    <string name="brand">Thương hiệu</string>
+    <string name="color">Màu sắc</string>
+    <string name="category">Danh mục</string>
+    <string name="select_images">Chọn ảnh</string>
+    <string name="create">Tạo</string>
+    
+    <!-- Common -->
+    <string name="back">Quay lại</string>
+    <string name="save">Lưu</string>
+    <string name="cancel">Hủy</string>
+    <string name="delete">Xóa</string>
+    <string name="edit">Sửa</string>
+    <string name="send">Gửi</string>
+    <string name="chat">Nhắn tin</string>
+    <string name="logout">Đăng xuất</string>
+</resources>
+
+
+
+
+
+
+
+
+
+
+
+

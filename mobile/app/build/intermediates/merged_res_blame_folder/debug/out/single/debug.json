@@ -1,0 +1,338 @@
+[
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_ic_profile_placeholder.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\ic_profile_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_ic_calendar.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\ic_calendar.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\anim_fade_in.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\anim\\fade_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\anim_slide_up.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\anim\\slide_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_placeholder_product.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\placeholder_product.xml"
+    },
+    {
+        "merged": "com.app.clothexchange.app-merged_res-63:/xml_backup_rules.xml.flat",
+        "source": "com.app.clothexchange.app-main-65:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_ic_location.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\ic_location.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_dialog_comment_bottom_sheet.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\dialog_comment_bottom_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_dialog_confirm.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\dialog_confirm.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_activity_profile.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_item_comment.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\item_comment.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_item_empty_state.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\item_empty_state.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_item_order.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\item_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_ic_edit.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\ic_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_item_product_grid.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\item_product_grid.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_ic_placeholder_image.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\ic_placeholder_image.xml"
+    },
+    {
+        "merged": "com.app.clothexchange.app-merged_res-63:/layout_activity_main.xml.flat",
+        "source": "com.app.clothexchange.app-main-65:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_ic_heart_red.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\ic_heart_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_dialog_schedule_meeting.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\dialog_schedule_meeting.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_item_product.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\item_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_dialog_ask_price.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\dialog_ask_price.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\anim_item_animation_fade_in.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\anim\\item_animation_fade_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_ic_clock.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\ic_clock.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_ic_note.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\ic_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_fragment_favorite.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\fragment_favorite.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_item_product_feed.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\item_product_feed.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\menu_bottom_navigation_menu.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\menu\\bottom_navigation_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_dialog_deal_price.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\dialog_deal_price.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\anim_slide_in_bottom.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\anim\\slide_in_bottom.xml"
+    },
+    {
+        "merged": "com.app.clothexchange.app-merged_res-63:/layout_dialog_confirm.xml.flat",
+        "source": "com.app.clothexchange.app-main-65:/layout/dialog_confirm.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_bg_input_field_focused.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\bg_input_field_focused.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_item_message.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\item_message.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_bg_gradient_card.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\bg_gradient_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_ic_price.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\ic_price.xml"
+    },
+    {
+        "merged": "com.app.clothexchange.app-merged_res-63:/layout_activity_splash.xml.flat",
+        "source": "com.app.clothexchange.app-main-65:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.app.clothexchange.app-merged_res-63:/layout_item_product.xml.flat",
+        "source": "com.app.clothexchange.app-main-65:/layout/item_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_activity_chat.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\activity_chat.xml"
+    },
+    {
+        "merged": "com.app.clothexchange.app-merged_res-63:/menu_bottom_navigation_menu.xml.flat",
+        "source": "com.app.clothexchange.app-main-65:/menu/bottom_navigation_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\anim_slide_in_right.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\anim\\slide_in_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_activity_edit_profile.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\activity_edit_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_bg_input_field.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\bg_input_field.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\mipmap-anydpi-v26_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\mipmap-anydpi-v26\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_item_conversation.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\item_conversation.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_activity_product_detail.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\activity_product_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_item_comment_preview.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\item_comment_preview.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_ic_comment.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\ic_comment.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_activity_my_products.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\activity_my_products.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\anim_scale_up.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\anim\\scale_up.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.app.clothexchange.app-merged_res-63:/xml_data_extraction_rules.xml.flat",
+        "source": "com.app.clothexchange.app-main-65:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_ic_logo.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\ic_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_bg_comment_count.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\bg_comment_count.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_activity_add_product.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\activity_add_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_activity_order.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\activity_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_ic_deal.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\ic_deal.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_item_category_filter.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\item_category_filter.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.app.clothexchange.app-merged_res-63:/layout_item_empty_state.xml.flat",
+        "source": "com.app.clothexchange.app-main-65:/layout/item_empty_state.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_fragment_chat_list.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\fragment_chat_list.xml"
+    },
+    {
+        "merged": "com.app.clothexchange.app-merged_res-63:/layout_dialog_loading.xml.flat",
+        "source": "com.app.clothexchange.app-main-65:/layout/dialog_loading.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\layout_dialog_loading.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\layout\\dialog_loading.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_bg_gradient_auth.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\bg_gradient_auth.xml"
+    },
+    {
+        "merged": "com.app.clothexchange.app-merged_res-63:/layout_activity_profile.xml.flat",
+        "source": "com.app.clothexchange.app-main-65:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-merged_res-63:\\drawable_ic_heart.xml.flat",
+        "source": "C:\\Users\\cuong\\.gradle\\daemon\\8.2\\com.app.clothexchange.app-main-65:\\drawable\\ic_heart.xml"
+    }
+]

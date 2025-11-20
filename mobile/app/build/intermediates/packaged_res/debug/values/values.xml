@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#10B981</color>
+    <color name="background">#FAFAFA</color>
+    <color name="black">#FF000000</color>
+    <color name="border">#E5E7EB</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="error">#EF4444</color>
+    <color name="gray_100">#F3F4F6</color>
+    <color name="gray_200">#E5E7EB</color>
+    <color name="gray_300">#D1D5DB</color>
+    <color name="gray_400">#9CA3AF</color>
+    <color name="gray_500">#6B7280</color>
+    <color name="gray_600">#4B5563</color>
+    <color name="info">#3B82F6</color>
+    <color name="light_gray">#F3F4F6</color>
+    <color name="primary">#6366F1</color>
+    <color name="primary_dark">#4F46E5</color>
+    <color name="primary_light">#818CF8</color>
+    <color name="purple_500">#6366F1</color>
+    <color name="success">#10B981</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surface_variant">#F5F5F5</color>
+    <color name="text_disabled">#D1D5DB</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="warning">#F59E0B</color>
+    <color name="white">#FFFFFFFF</color>
+    <dimen name="avatar_size_large">64dp</dimen>
+    <dimen name="avatar_size_medium">48dp</dimen>
+    <dimen name="avatar_size_small">32dp</dimen>
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="corner_radius_large">16dp</dimen>
+    <dimen name="corner_radius_medium">12dp</dimen>
+    <dimen name="corner_radius_small">8dp</dimen>
+    <dimen name="elevation_high">8dp</dimen>
+    <dimen name="elevation_low">2dp</dimen>
+    <dimen name="elevation_medium">4dp</dimen>
+    <dimen name="icon_size_large">32dp</dimen>
+    <dimen name="icon_size_medium">24dp</dimen>
+    <dimen name="icon_size_small">16dp</dimen>
+    <dimen name="input_height">48dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_tiny">4dp</dimen>
+    <dimen name="spacing_xlarge">32dp</dimen>
+    <dimen name="text_size_large">20sp</dimen>
+    <dimen name="text_size_medium">16sp</dimen>
+    <dimen name="text_size_normal">14sp</dimen>
+    <dimen name="text_size_small">12sp</dimen>
+    <dimen name="text_size_tiny">10sp</dimen>
+    <dimen name="text_size_xlarge">24sp</dimen>
+    <dimen name="text_size_xxlarge">28sp</dimen>
+    <string name="add_product">Thêm sản phẩm</string>
+    <string name="app_name">Trao Đổi Quần Áo</string>
+    <string name="back">Quay lại</string>
+    <string name="brand">Thương hiệu</string>
+    <string name="cancel">Hủy</string>
+    <string name="category">Danh mục</string>
+    <string name="chat">Nhắn tin</string>
+    <string name="color">Màu sắc</string>
+    <string name="condition">Tình trạng</string>
+    <string name="confirm_password">Xác nhận mật khẩu</string>
+    <string name="create">Tạo</string>
+    <string name="delete">Xóa</string>
+    <string name="description">Mô tả</string>
+    <string name="edit">Sửa</string>
+    <string name="email">Email</string>
+    <string name="email_or_phone">Email hoặc số điện thoại</string>
+    <string name="exchange_mode">Chế độ trao đổi</string>
+    <string name="full_name">Họ và tên</string>
+    <string name="login">Đăng nhập</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="nav_chats">Tin nhắn</string>
+    <string name="nav_favorites">Yêu thích</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_profile">Cá nhân</string>
+    <string name="password">Mật khẩu</string>
+    <string name="phone">Số điện thoại</string>
+    <string name="price">Giá</string>
+    <string name="register">Đăng ký</string>
+    <string name="save">Lưu</string>
+    <string name="select_images">Chọn ảnh</string>
+    <string name="send">Gửi</string>
+    <string name="size">Kích thước</string>
+    <string name="title">Tiêu đề</string>
+    <style name="CircleImageView">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+    <style name="Theme.ClothExchange" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="textInputStyle">@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox</item>
+        <item name="android:textAppearance">@style/TextAppearance.MaterialComponents.Body1</item>
+    </style>
+    <style name="Theme.ClothExchange.NoActionBar" parent="Theme.ClothExchange">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="textInputStyle">@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox</item>
+    </style>
+    <style name="Theme.ClothExchange.Splash" parent="Theme.ClothExchange.NoActionBar">
+        <item name="android:windowBackground">@color/primary</item>
+    </style>
+</resources>

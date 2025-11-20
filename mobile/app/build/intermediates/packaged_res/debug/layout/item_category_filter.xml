@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.button.MaterialButton
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/btn_category"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="@dimen/spacing_small"
+    android:text="Tất cả"
+    android:textSize="@dimen/text_size_normal"
+    android:textStyle="bold"
+    style="@style/Widget.MaterialComponents.Button"
+    app:cornerRadius="50dp"
+    app:strokeWidth="0dp"
+    android:paddingHorizontal="20dp"
+    android:paddingVertical="8dp"
+    android:minWidth="0dp"
+    android:minHeight="0dp"
+    android:insetLeft="0dp"
+    android:insetTop="0dp"
+    android:insetRight="0dp"
+    android:insetBottom="0dp" />
+
